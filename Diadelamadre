@@ -8,11 +8,11 @@
 <body style="background-color: #000; text-align: center;">
 
     <!-- Imagen que se verá en la página -->
-    <img src="ruta/a/tu/imagen.jpg" alt="Imagen" width="80%" />
+    <img src="https://drive.google.com/uc?export=download&id=1AulGzBcmWumYtqFsVB0bAdwDYzDlJPmn" alt="Imagen" width="80%" />
 
     <!-- Reproductor de música que se activa al cargar la página -->
     <audio autoplay>
-        <source src="ruta/a/tu/musica.mp3" type="audio/mp3">
+        <source src="https://drive.google.com/uc?export=download&id=14ZIVIvU3eUgEi_RfsVSELkLmbvRZL0EX" type="audio/mp3">
         Tu navegador no soporta el formato de audio.
     </audio>
 
